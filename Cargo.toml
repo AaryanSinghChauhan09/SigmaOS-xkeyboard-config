@@ -10,3 +10,7 @@ description = "SigmaOS xkeyboard-config component inspired by Linux Mint / Omarc
 [lib]
 name = "sigmaos_xkeyboard_config"
 path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-xkeyboard-config"
+path = "src/main.rs"
