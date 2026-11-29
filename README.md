@@ -14,3 +14,13 @@ cargo test
 ```
 
 Part of the SigmaOS multi-repository component ecosystem.
+
+## Usage
+
+```bash
+sigmaos-xkeyboard-config --help    # list | set <layout> [variant] | status | models | options <opts>
+```
+
+## Commands
+
+`list | set <layout> [variant] | status | models | options <opts>`
