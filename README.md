@@ -1,6 +1,6 @@
 # SigmaOS-xkeyboard-config
 
-SigmaOS SigmaOS-xkeyboard-config component
+SigmaOS-xkeyboard-config component
 
 - **Category:** Components
 - **Engine:** component

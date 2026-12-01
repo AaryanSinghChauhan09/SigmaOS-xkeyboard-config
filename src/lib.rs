@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-xkeyboard-config — SigmaOS xkeyboard-config component inspired by Linux Mint / Omarchy / Arch Linux.
+//! SigmaOS-xkeyboard-config — SigmaOS xkeyboard-config component inspired by Linux Mint / SigmaOS / Arch Linux.
 //!
-//! INI-style config file model (GTK/KDE/Omarchy): sections, key=value, comments, deterministic render.
+//! INI-style config file model (GTK/KDE/SigmaOS): sections, key=value, comments, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
 //! component isolation, stable API, deterministic tests.
 #![forbid(unsafe_code)]
