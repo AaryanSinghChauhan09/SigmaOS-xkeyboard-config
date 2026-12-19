@@ -1,6 +1,6 @@
 ---
 name: sigmaos-xkeyboard-config-maintenance
-description: Maintain SigmaOS-xkeyboard-config (system): SigmaOS-xkeyboard-config component
+description: "Maintain SigmaOS-xkeyboard-config (system): SigmaOS-xkeyboard-config component"
 ---
 
 # SigmaOS-xkeyboard-config Maintenance & Parity Skill
