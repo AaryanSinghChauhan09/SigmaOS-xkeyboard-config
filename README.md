@@ -27,4 +27,4 @@ sigmaos-xkeyboard-config --help    # list | set <layout> [variant] | status | mo
 
 ## See Also
 
-- [SigmaOS-input-manager](../SigmaOS-input-manager/README.md) — input manager- [SigmaOS-wayland-portal](../SigmaOS-wayland-portal/README.md) — Wayland portal
+- [SigmaOS-input-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-input-manager) — input manager- [SigmaOS-wayland-portal](https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-portal) — Wayland portal
