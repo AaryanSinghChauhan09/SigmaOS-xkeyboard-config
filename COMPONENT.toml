@@ -3,7 +3,7 @@ name = "SigmaOS-xkeyboard-config"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-xkeyboard-config component"
+description = "sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap"
 upstream = []
 
 [contract]
