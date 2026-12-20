@@ -1,6 +1,6 @@
 # SigmaOS-xkeyboard-config
 
-SigmaOS-xkeyboard-config component
+sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap.
 
 ## Overview
 
