@@ -7,7 +7,7 @@ description = "sigmaos-xkeyboard-config — X11 keyboard layout control via setx
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-xkeyboard-config"]
 depends_on = []
 
 [maturity]
