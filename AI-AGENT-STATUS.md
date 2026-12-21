@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-xkeyboard-config
 - **Description:** sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
-- **Implementation:** Rust crate — 2 source file(s), ~271 LOC
+- **Implementation:** Rust — 3 source file(s), ~281 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs(readme): regenerate with extracted CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
