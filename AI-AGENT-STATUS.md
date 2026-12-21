@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-xkeyboard-config
-- **Description:** SigmaOS-xkeyboard-config component
+- **Description:** sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
 - **Implementation:** Rust crate — 2 source file(s), ~271 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
+- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 4
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
