@@ -4,7 +4,7 @@ SigmaOS-xkeyboard-config component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-xkeyboard-config`
 - **Maturity:** Implemented
 - **Language:** rust
 
