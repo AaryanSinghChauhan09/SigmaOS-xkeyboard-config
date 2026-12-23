@@ -1,6 +1,6 @@
 # SigmaOS-xkeyboard-config
 
-- **Description:** sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
+- **Description:** X11 keyboard layout control via setxkbmap
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~271 non-empty LOC
 - **Tests:** `tests/` present

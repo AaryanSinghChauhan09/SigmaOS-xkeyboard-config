@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
+- **Description:** X11 keyboard layout control via setxkbmap
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-xkeyboard-config` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
